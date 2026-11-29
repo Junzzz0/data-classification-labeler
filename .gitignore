@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+*.xlsx
+*.xls
+*.db
+*.sqlite*
+*.labels.csv
+/results/
+/inputs/

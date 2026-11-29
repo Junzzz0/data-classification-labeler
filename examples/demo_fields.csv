@@ -1,0 +1,8 @@
+table,field,description
+demo_accounts,account_id,Internal record identifier
+demo_accounts,email_address,Contact email address
+demo_accounts,birth_date,Birth date
+demo_orders,order_total,Order total in the local currency
+demo_catalog,product_title,Title displayed in the public catalog
+demo_catalog,auxiliary_note,Optional annotation
+demo_contacts,contact_value,Can contain an email address or a phone number
